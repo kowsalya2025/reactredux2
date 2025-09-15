@@ -1,0 +1,11 @@
+/* Base styles - minimal since we're using Tailwind CDN */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* Custom animations can be added here if needed */
